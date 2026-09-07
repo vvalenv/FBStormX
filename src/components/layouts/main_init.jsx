@@ -94,8 +94,8 @@ export function Main() {
                                 <input  id="00NPj000005tyVM" name="00NPj000005tyVM" type="checkbox" value="1" />
                             </div>
                             <div className="form-group-checkbox">
-                                <label htmlFor="00NPj000005tyVL" className="p-subtext-terms">By checking this box, I agree to receive recurring marketing and promotional text messages from FB StormX at the mobile number provided, including information about services, special offers, and promotions. 
-                                    Messages may be sent using automated technology. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase. I have read and agree to the <Link to="/privacy-policy">Privacy Policy</Link> and <Link to="/sms-terms">Terms &amp; Conditions</Link>.</label>
+                                <label htmlFor="00NPj000005tyVL" className="p-subtext-terms">By checking this box, I agree to receive recurring marketing and promotional text messages from FB StormX at the mobile number provided, including information about services, special offers, and promotions. Messages may be sent using automated technology. Message frequency varies. 
+                                    Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase. I have read and agree to the <Link to="/privacy-policy">Privacy Policy</Link> and <Link to="/sms-terms">Terms &amp; Conditions</Link>.</label>
                                 <input  id="00NPj000005tyVL" name="00NPj000005tyVL" type="checkbox" value="1" />
                             </div>
                             <input type="submit" name="submit" className="submit-contact" value="Send"/>
